@@ -6,7 +6,9 @@ Before we jump into doing that, though, please take the time to read through the
 
 ## Disclaimers
 
-This build is by no means easy.  The skills you will need to complete this build include micro
+I make no promises that following this tutorial correctly will create a functioning device.  At the time of writing this, the only person who has successfully make a Wilson Thrust is me.  While I know the device can be created, this tutorial is untested.  I apologize for any mistakes and I promise to fix issues as they are brought to my attention.  That is the best I can do.
+
+By my standards, this build is not easy.  Perhaps
 
 ## Rules and Requests
 

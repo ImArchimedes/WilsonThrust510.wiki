@@ -2,7 +2,7 @@
 
 This Wiki will guide you through the process of printing and assembling your Wilson Thrust 510.
 
-Before we jump into doing that, though, please take the time to read through the following boring but important sections called **Disclaimers** and **Rules**.
+Before we jump into doing that, though, please take the time to read through the following boring but important sections called **Disclaimers**, **Rules**, and **Base Level Required Equipment**.
 
 ## Disclaimers
 
@@ -33,6 +33,10 @@ I've decided to keep this project open source.  All design files will be provide
 1. **Do not sell any part of this design either through selling design instructions or a finished product that uses parts and/or designs from this build.**
 1. **If you modify the design, share it with the [r/HotasDIY](https://www.reddit.com/r/HotasDIY/) community**
 1. **When you share a design or build that uses parts or design concepts from the Wilson Thrust, make sure to say so in your post and link back to this site.**
+
+## Base-Level Required Equipment
+
+* **Access to a Fused Filament Fabrication (FFF) 3d printer** Minimum Dimensions: 150 mm X Axis (width), 120 mm Y Axis (depth), 130 mm Z Axis (height)
 
 
 

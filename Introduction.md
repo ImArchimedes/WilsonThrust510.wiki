@@ -1,4 +1,4 @@
-# Welcome to the Wilson Thrust 510 Tutorial.
+# Welcome to the Wilson Thrust 510 Tutorial
 
 This Wiki will guide you through the process of printing and assembling your Wilson Thrust 510.
 

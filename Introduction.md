@@ -6,11 +6,27 @@ Before we jump into doing that, though, please take the time to read through the
 
 ## Disclaimers
 
-I make no promises that following this tutorial correctly will create a functioning device.  At the time of writing this, the only person who has successfully make a Wilson Thrust is me.  While I know the device can be created, this tutorial is untested.  I apologize for any mistakes and I promise to fix issues as they are brought to my attention.  That is the best I can do.
+**1. I make no promises that following this tutorial correctly will create a working Wilson Thrust.**
+At the time of writing this, the only person who has successfully made a Wilson Thrust is myself.  While I know the device can be created, this tutorial is untested.  It's possible I made mistakes in one or more of my tutorials that will cause your build not to work. I apologize for any mistakes and I promise to fix issues as they are brought to my attention.  That is the best I can do.  I will not accept any responsibility for time or money lost in attempting to make this throttle.
 
-By my standards, this build is not easy.  Perhaps
+**2. This build is not easy.**
+... at least by my standards. I was able to teach myself all the techniques I needed but it was frustrating at times.  Here is a list of the skills you will need for this build:
+* Hand soldering extremely small parts
+* Reflow soldering extremely  small surface mounted parts ([Example](https://github.com/ImArchimedes/WilsonThrust510/blob/main/Renders/Hat%20Boards%20for%20Scale%20-%20Bottom.PNG))
+* Wire management in very tight spaces
+* Leather cutting
+* Dimensionally accurate 3d printing of small parts
+* Dimensionally accurate 3d printing of large parts
+* Loading firmware with MMJoy2
+* Sanding 3d printed parts to a smooth finish
+* Painting
+* Top Coating
 
-## Rules and Requests
+If this seems too daunting, the Wilson Thrust may not be right for you.
+
+
+
+## Rules
 
 I've decided to keep this project open source.  All design files will be provided so that, if you have the ability and the want, you can modify any and all of this build in any way you'd like.  My only two requirements are as follows.
 

@@ -1,1 +1,0 @@
-Stub for Wilson Thrust 510 description

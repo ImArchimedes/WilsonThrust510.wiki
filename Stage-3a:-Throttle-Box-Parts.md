@@ -1,12 +1,8 @@
 # Throttle Box Parts
 
-Each part you will need to print is listed here with a link to the 3mf file and a picture of how I oriented the part when I printed it along with the settings I used in Simplify3d.  If there is a number in parenthesis in the part name like "(x 5)", that indicates how many of the part you need to print.  Settings and orientation may need to be tweaked due to your printer's calibration, nozzle size, and capability.  
+Below are the parts you need to print that make up the box that is the base for your throttle.  
   
 Note that any darker columns/lines you see in these images are supports.  To see a larger version of an orientation image, hold your Ctrl key and left-click the thumbnail and a larger version of the image will open in a new tab.
-
-## Throttle Box Parts
-
-Below are the parts you need to print that make up the box that is the base for your throttle.  
   
 ***  
   
